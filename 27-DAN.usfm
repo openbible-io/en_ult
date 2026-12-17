@@ -1311,11 +1311,11 @@
 \w made|x-occurrence="2" x-occurrences="2"\w*
 \w us|x-occurrence="1" x-occurrences="1"\w*
 \w know|x-occurrence="2" x-occurrences="2"\w*\zaln-e\*
-\w the|x-occurrence="1" x-occurrences="2"\w*
-\zaln-s |x-strong="H4406" x-lemma="מִלָּה" x-morph="Ar,Ncfsc" x-occurrence="1" x-occurrences="1" x-content="מִלַּ֥ת"\*\w matter|x-occurrence="1" x-occurrences="1"\w*\zaln-e\*
-\w of|x-occurrence="2" x-occurrences="2"\w*
-\zaln-s |x-strong="H4406" x-lemma="מִלָּה" x-morph="Ar,Ncfsc" x-occurrence="1" x-occurrences="1" x-content="מִלַּ֥ת"\*\w the|x-occurrence="2" x-occurrences="2"\w*\zaln-e\*
-\zaln-s |x-strong="H4430" x-lemma="מֶלֶךְ" x-morph="Ar,Ncmsd:Td" x-occurrence="1" x-occurrences="1" x-content="מַלְכָּ֖⁠א"\*\w king|x-occurrence="1" x-occurrences="1"\w*\zaln-e\*.”
+\zaln-s |x-strong="H4406" x-lemma="מִלָּה" x-morph="Ar,Ncfsc" x-occurrence="1" x-occurrences="1" x-content="מִלַּ֥ת"\*\w the|x-occurrence="1" x-occurrences="2"\w*
+\w matter|x-occurrence="1" x-occurrences="1"\w*\zaln-e\*
+\zaln-s |x-strong="H4430" x-lemma="מֶלֶךְ" x-morph="Ar,Ncmsd:Td" x-occurrence="1" x-occurrences="1" x-content="מַלְכָּ֖⁠א"\*\w of|x-occurrence="2" x-occurrences="2"\w*
+\w the|x-occurrence="2" x-occurrences="2"\w*
+\w king|x-occurrence="1" x-occurrences="1"\w*\zaln-e\*.”
 
 \ts\*
 \p
@@ -1510,7 +1510,7 @@
 \ts\*
 \v 29 \zaln-s |x-strong="H0607" x-lemma="אַנְתָּה" x-morph="Ar,Pp2ms" x-occurrence="1" x-occurrences="1" x-content="אַ֣נְתְּה"\*\w You|x-occurrence="1" x-occurrences="1"\w*\zaln-e\*,
 \zaln-s |x-strong="H4430" x-lemma="מֶלֶךְ" x-morph="Ar,Ncmsd:Td" x-occurrence="1" x-occurrences="1" x-content="מַלְכָּ֗⁠א"\*\w O|x-occurrence="1" x-occurrences="1"\w*
-\w king|x-occurrence="1" x-occurrences="1"\w*\zaln-e\*,
+\w King|x-occurrence="1" x-occurrences="1"\w*\zaln-e\*,
 \zaln-s |x-strong="H7476" x-lemma="רַעְיוֹן" x-morph="Ar,Ncmpc:Sp2ms" x-occurrence="1" x-occurrences="1" x-content="רַעְיוֹנָ⁠ךְ֙"\*\w your|x-occurrence="1" x-occurrences="2"\w*
 \w thoughts|x-occurrence="1" x-occurrences="1"\w*\zaln-e\*
 \zaln-s |x-strong="H5559" x-lemma="סְלִק" x-morph="Ar,Vqp3mp" x-occurrence="1" x-occurrences="1" x-content="סְלִ֔קוּ"\*\w arose|x-occurrence="1" x-occurrences="1"\w*\zaln-e\*

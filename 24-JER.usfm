@@ -5903,8 +5903,8 @@
 \w Son|x-occurrence="1" x-occurrences="1"\w*
 \w of|x-occurrence="3" x-occurrences="4"\w*\zaln-e\*
 \zaln-s |x-strong="H2011" x-lemma="הִנֹּם" x-morph="He,Np" x-occurrence="1" x-occurrences="1" x-content="הִנֹּ֔ם"\*\w Hinnom|x-occurrence="1" x-occurrences="1"\w*\zaln-e\*,
-\zaln-s |x-strong="H3588b" x-lemma="כִּי" x-morph="He,C" x-occurrence="1" x-occurrences="1" x-content="כִּ֖י"\*\w but|x-occurrence="1" x-occurrences="1"\w*
-\w rather|x-occurrence="1" x-occurrences="1"\w*\zaln-e\*,
+\zaln-s |x-strong="H3588b" x-lemma="כִּי" x-morph="He,C" x-occurrence="1" x-occurrences="1" x-content="כִּ֖י"\*\w but|x-occurrence="1" x-occurrences="1"\w*\zaln-e\*
+\zaln-s |x-strong="H0518b" x-lemma="אִם" x-morph="He,C" x-occurrence="1" x-occurrences="1" x-content="אִם"\*\w rather|x-occurrence="1" x-occurrences="1"\w*\zaln-e\*,
 \zaln-s |x-strong="H1516" x-lemma="גַּיְא" x-morph="He,Ncbsc" x-occurrence="1" x-occurrences="1" x-content="גֵּ֣יא"\*\w the|x-occurrence="4" x-occurrences="4"\w*
 \w Valley|x-occurrence="2" x-occurrences="2"\w*
 \w of|x-occurrence="4" x-occurrences="4"\w*\zaln-e\*
@@ -5928,16 +5928,16 @@
 \zaln-s |x-strong="d:H5971a" x-lemma="עַם" x-morph="He,Td:Ncmsa" x-occurrence="1" x-occurrences="1" x-content="הָ⁠עָ֤ם"\*\w people|x-occurrence="1" x-occurrences="1"\w*\zaln-e\*
 \zaln-s |x-strong="c:H1961" x-lemma="הָיָה" x-morph="He,C:Vqq3fs" x-occurrence="1" x-occurrences="1" x-content="וְֽ⁠הָ֨יְתָ֜ה"\*\w will|x-occurrence="1" x-occurrences="2"\w*
 \w be|x-occurrence="1" x-occurrences="2"\w*\zaln-e\*
-\zaln-s |x-strong="l:H3978" x-lemma="מַאֲכָל" x-morph="He,R:Ncmsa" x-occurrence="1" x-occurrences="1" x-content="לְ⁠מַֽאֲכָ֔ל"\*\w for|x-occurrence="1" x-occurrences="3"\w*
+\zaln-s |x-strong="l:H3978" x-lemma="מַאֲכָל" x-morph="He,R:Ncmsa" x-occurrence="1" x-occurrences="1" x-content="לְ⁠מַֽאֲכָ֔ל"\*\w for|x-occurrence="1" x-occurrences="1"\w*
 \w food|x-occurrence="1" x-occurrences="1"\w*\zaln-e\*
-\zaln-s |x-strong="l:H5775" x-lemma="עוֹף" x-morph="He,R:Ncmsc" x-occurrence="1" x-occurrences="1" x-content="לְ⁠ע֥וֹף"\*\w for|x-occurrence="2" x-occurrences="3"\w*
+\zaln-s |x-strong="l:H5775" x-lemma="עוֹף" x-morph="He,R:Ncmsc" x-occurrence="1" x-occurrences="1" x-content="לְ⁠ע֥וֹף"\*\w to|x-occurrence="1" x-occurrences="3"\w*
 \w the|x-occurrence="2" x-occurrences="5"\w*
 \w bird|x-occurrence="1" x-occurrences="1"\w*
 \w of|x-occurrence="2" x-occurrences="3"\w*\zaln-e\*
 \zaln-s |x-strong="d:H8064" x-lemma="שָׁמַיִם" x-morph="He,Td:Ncmpa" x-occurrence="1" x-occurrences="1" x-content="הַ⁠שָּׁמַ֖יִם"\*\w the|x-occurrence="3" x-occurrences="5"\w*
 \w heavens|x-occurrence="1" x-occurrences="1"\w*\zaln-e\*
 \zaln-s |x-strong="c:l:H0929" x-lemma="בְּהֵמָה" x-morph="He,C:R:Ncfsc" x-occurrence="1" x-occurrences="1" x-content="וּ⁠לְ⁠בֶהֱמַ֣ת"\*\w and|x-occurrence="1" x-occurrences="2"\w*
-\w for|x-occurrence="3" x-occurrences="3"\w*
+\w to|x-occurrence="2" x-occurrences="3"\w*
 \w the|x-occurrence="4" x-occurrences="5"\w*
 \w beast|x-occurrence="1" x-occurrences="1"\w*
 \w of|x-occurrence="3" x-occurrences="3"\w*\zaln-e\*
@@ -5948,7 +5948,7 @@
 \w will|x-occurrence="2" x-occurrences="2"\w*
 \w be|x-occurrence="2" x-occurrences="2"\w*
 \w none|x-occurrence="1" x-occurrences="1"\w*\zaln-e\*
-\zaln-s |x-strong="H2729" x-lemma="חָרַד" x-morph="He,Vhrmsa" x-occurrence="1" x-occurrences="1" x-content="מַחֲרִֽיד"\*\w to|x-occurrence="1" x-occurrences="1"\w*
+\zaln-s |x-strong="H2729" x-lemma="חָרַד" x-morph="He,Vhrmsa" x-occurrence="1" x-occurrences="1" x-content="מַחֲרִֽיד"\*\w to|x-occurrence="3" x-occurrences="3"\w*
 \w frighten|x-occurrence="1" x-occurrences="1"\w* {\w them|x-occurrence="1" x-occurrences="1"\w*\zaln-e\*}.
 \v 34 \zaln-s |x-strong="c:H7673a" x-lemma="שָׁבַת" x-morph="He,C:Vhq1cs" x-occurrence="1" x-occurrences="1" x-content="וְ⁠הִשְׁבַּתִּ֣י"\*\w And|x-occurrence="1" x-occurrences="1"\w*
 \w I|x-occurrence="1" x-occurrences="1"\w*
@@ -8493,7 +8493,7 @@
 \zaln-s |x-strong="H3068" x-lemma="יְהֹוָה" x-morph="He,Np" x-occurrence="1" x-occurrences="1" x-content="יְהוָ֔ה"\*\w Yahweh|x-occurrence="1" x-occurrences="1"\w*\zaln-e\*, ‘\zaln-s |x-strong="H2009" x-lemma="הִנֵּה" x-morph="He,Tm:Sp1cs" x-occurrence="1" x-occurrences="1" x-content="הִנְ⁠נִ֨י"\*\w Behold|x-occurrence="1" x-occurrences="1"\w*
 \w me|x-occurrence="1" x-occurrences="2"\w*\zaln-e\*
 \zaln-s |x-strong="H0935" x-lemma="בּוֹא" x-morph="He,Vhrmsa" x-occurrence="1" x-occurrences="1" x-content="מֵבִ֤יא"\*\w bringing|x-occurrence="1" x-occurrences="1"\w*\zaln-e\*
-\zaln-s |x-strong="H7451c" x-lemma="רַע" x-morph="He,Ncfsa" x-occurrence="1" x-occurrences="1" x-content="רָעָ֔ה"\*\w calamity|x-occurrence="1" x-occurrences="1"\w*\zaln-e\*
+\zaln-s |x-strong="H7451c" x-lemma="רַע" x-morph="He,Ncfsa" x-occurrence="1" x-occurrences="1" x-content="רָעָ֔ה"\*\w disaster|x-occurrence="1" x-occurrences="1"\w*\zaln-e\*
 \zaln-s |x-strong="H0413" x-lemma="אֵל" x-morph="He,R:Sp3mp" x-occurrence="1" x-occurrences="1" x-content="אֲלֵי⁠הֶם֙"\*\w to|x-occurrence="1" x-occurrences="4"\w*
 \w them|x-occurrence="1" x-occurrences="2"\w*\zaln-e\*,
 \zaln-s |x-strong="H0834a" x-lemma="אֲשֶׁר" x-morph="He,Tr" x-occurrence="1" x-occurrences="1" x-content="אֲשֶׁ֥ר"\*\w which|x-occurrence="1" x-occurrences="1"\w*\zaln-e\*
@@ -13903,29 +13903,32 @@
 \zaln-s |x-strong="H3068" x-lemma="יְהֹוָה" x-morph="He,Np" x-occurrence="1" x-occurrences="1" x-content="יְהוָ֔ה"\*\w Yahweh|x-occurrence="1" x-occurrences="1"\w*\zaln-e\*: “\zaln-s |x-strong="H1980" x-lemma="הָלַךְ" x-morph="He,Vqa" x-occurrence="1" x-occurrences="1" x-content="הָל֛וֹךְ"\*\w Go|x-occurrence="1" x-occurrences="1"\w*\zaln-e\*
 \zaln-s |x-strong="c:H7069" x-lemma="קָנָה" x-morph="He,C:Vqq2ms" x-occurrence="1" x-occurrences="1" x-content="וְ⁠קָנִ֥יתָ"\*\w and|x-occurrence="1" x-occurrences="3"\w*
 \w buy|x-occurrence="1" x-occurrences="1"\w*\zaln-e\*
-\zaln-s |x-strong="H3335" x-lemma="יָצַר" x-morph="He,Vqrmsc" x-occurrence="1" x-occurrences="1" x-content="יוֹצֵ֣ר"\*\w a|x-occurrence="1" x-occurrences="1"\w*
-\w potter|x-occurrence="1" x-occurrences="1"\w*’\w s|x-occurrence="1" x-occurrences="1"\w*\zaln-e\*
-\zaln-s |x-strong="H2789" x-lemma="חֶרֶשׂ" x-morph="He,Ncmsa" x-occurrence="1" x-occurrences="1" x-content="חָ֑רֶשׂ"\*\w earthenware|x-occurrence="1" x-occurrences="1"\w*\zaln-e\*
-\zaln-s |x-strong="H1228" x-lemma="בַּקְבֻּק" x-morph="He,Ncmsc" x-occurrence="1" x-occurrences="1" x-content="בַקְבֻּ֖ק"\*\w jar|x-occurrence="1" x-occurrences="1"\w*\zaln-e\*,
-\zaln-s |x-strong="c:m:H2205" x-lemma="זָקֵן" x-morph="He,C:R:Aampc" x-occurrence="1" x-occurrences="1" x-content="וּ⁠מִ⁠זִּקְנֵ֣י"\*\w and|x-occurrence="2" x-occurrences="3"\w*\zaln-e\*
-{\zaln-s |x-strong="c:m:H2205" x-lemma="זָקֵן" x-morph="He,C:R:Aampc" x-occurrence="1" x-occurrences="1" x-content="וּ⁠מִ⁠זִּקְנֵ֣י"\*\w take|x-occurrence="1" x-occurrences="1"\w*}
-\w from|x-occurrence="1" x-occurrences="2"\w*
-\w of|x-occurrence="1" x-occurrences="5"\w*
+\zaln-s |x-strong="H1228" x-lemma="בַּקְבֻּק" x-morph="He,Ncmsc" x-occurrence="1" x-occurrences="1" x-content="בַקְבֻּ֖ק"\*\w a|x-occurrence="1" x-occurrences="1"\w*
+\w jar|x-occurrence="1" x-occurrences="1"\w*
+\w of|x-occurrence="1" x-occurrences="6"\w*\zaln-e\*
+\zaln-s |x-strong="H3335" x-lemma="יָצַר" x-morph="He,Vqrmsc" x-occurrence="1" x-occurrences="1" x-content="יוֹצֵ֣ר"\*\w one|x-occurrence="1" x-occurrences="1"\w*
+\w forming|x-occurrence="1" x-occurrences="1"\w*
+\w of|x-occurrence="2" x-occurrences="6"\w*\zaln-e\*
+\zaln-s |x-strong="H2789" x-lemma="חֶרֶשׂ" x-morph="He,Ncmsa" x-occurrence="1" x-occurrences="1" x-content="חָ֑רֶשׂ"\*\w clay|x-occurrence="1" x-occurrences="1"\w*\zaln-e\*,
+\zaln-s |x-strong="c:m:H2205" x-lemma="זָקֵן" x-morph="He,C:R:Aampc" x-occurrence="1" x-occurrences="1" x-content="וּ⁠מִ⁠זִּקְנֵ֣י"\*\w and|x-occurrence="2" x-occurrences="3"\w* {\w take|x-occurrence="1" x-occurrences="1"\w*}
+\w from|x-occurrence="1" x-occurrences="2"\w* \zaln-e\*
+\zaln-s |x-strong="c:m:H2205" x-lemma="זָקֵן" x-morph="He,C:R:Aampc" x-occurrence="1" x-occurrences="1" x-content="וּ⁠מִ⁠זִּקְנֵ֣י"\*\w of|x-occurrence="3" x-occurrences="6"\w*
 \w the|x-occurrence="1" x-occurrences="4"\w*
-\w elders|x-occurrence="1" x-occurrences="2"\w*\zaln-e\*
-\zaln-s |x-strong="d:H5971a" x-lemma="עַם" x-morph="He,Td:Ncmsa" x-occurrence="1" x-occurrences="1" x-content="הָ⁠עָ֔ם"\*\w of|x-occurrence="2" x-occurrences="5"\w*
-\w the|x-occurrence="2" x-occurrences="4"\w*
+\w elder|x-occurrence="1" x-occurrences="2"\w*
+\w ones|x-occurrence="1" x-occurrences="2"\w*
+\w of|x-occurrence="4" x-occurrences="6"\w*\zaln-e\*
+\zaln-s |x-strong="d:H5971a" x-lemma="עַם" x-morph="He,Td:Ncmsa" x-occurrence="1" x-occurrences="1" x-content="הָ⁠עָ֔ם"\*\w the|x-occurrence="2" x-occurrences="4"\w*
 \w people|x-occurrence="1" x-occurrences="1"\w*\zaln-e\*
 \zaln-s |x-strong="c:m:H2205" x-lemma="זָקֵן" x-morph="He,C:R:Aampc" x-occurrence="1" x-occurrences="1" x-content="וּ⁠מִ⁠זִּקְנֵ֖י"\*\w and|x-occurrence="3" x-occurrences="3"\w*
-\w of|x-occurrence="3" x-occurrences="5"\w*
-\w from|x-occurrence="2" x-occurrences="2"\w*
-\w of|x-occurrence="4" x-occurrences="5"\w*
+\w from|x-occurrence="2" x-occurrences="2"\w* \zaln-e\*
+\zaln-s |x-strong="c:m:H2205" x-lemma="זָקֵן" x-morph="He,C:R:Aampc" x-occurrence="1" x-occurrences="1" x-content="וּ⁠מִ⁠זִּקְנֵ֖י"\*\w of|x-occurrence="5" x-occurrences="6"\w*
 \w the|x-occurrence="3" x-occurrences="4"\w*
-\w elders|x-occurrence="2" x-occurrences="2"\w*\zaln-e\*
-\zaln-s |x-strong="d:H3548" x-lemma="כֹּהֵן" x-morph="He,Td:Ncmpa" x-occurrence="1" x-occurrences="1" x-content="הַ⁠כֹּהֲנִֽים"\*\w of|x-occurrence="5" x-occurrences="5"\w*
-\w the|x-occurrence="4" x-occurrences="4"\w*
-\w priests|x-occurrence="1" x-occurrences="1"\w*\zaln-e\*.
-\v 2 \zaln-s |x-strong="c:H3318" x-lemma="יָצָא" x-morph="He,C:Vqq2ms" x-occurrence="1" x-occurrences="1" x-content="וְ⁠יָצָ֨אתָ֙"\*\w And|x-occurrence="1" x-occurrences="1"\w*
+\w elder|x-occurrence="2" x-occurrences="2"\w*
+\w ones|x-occurrence="2" x-occurrences="2"\w*
+\w of|x-occurrence="6" x-occurrences="6"\w*\zaln-e\*
+\zaln-s |x-strong="d:H3548" x-lemma="כֹּהֵן" x-morph="He,Td:Ncmpa" x-occurrence="1" x-occurrences="1" x-content="הַ⁠כֹּהֲנִֽים"\*\w the|x-occurrence="4" x-occurrences="4"\w*
+\w priests|x-occurrence="1" x-occurrences="1"\w*\zaln-e\*,
+\v 2 \zaln-s |x-strong="c:H3318" x-lemma="יָצָא" x-morph="He,C:Vqq2ms" x-occurrence="1" x-occurrences="1" x-content="וְ⁠יָצָ֨אתָ֙"\*\w and|x-occurrence="1" x-occurrences="2"\w*
 \w go|x-occurrence="1" x-occurrences="1"\w*
 \w out|x-occurrence="1" x-occurrences="1"\w*\zaln-e\*
 \zaln-s |x-strong="H0413" x-lemma="אֵל" x-morph="He,R" x-occurrence="1" x-occurrences="1" x-content="אֶל"\*\w to|x-occurrence="1" x-occurrences="2"\w*\zaln-e\*
@@ -13944,7 +13947,7 @@
 \w the|x-occurrence="4" x-occurrences="5"\w*\zaln-e\*
 \zaln-s |x-strong="d:H2777" x-lemma="חַרְסוּת" x-morph="He,Td:Ncfsa" x-occurrence="1" x-occurrences="1" x-content="ה⁠חרסות"\*\w Potsherd|x-occurrence="1" x-occurrences="1"\w*
 \w Gate|x-occurrence="1" x-occurrences="1"\w*\zaln-e\*,
-\zaln-s |x-strong="c:H7121" x-lemma="קָרָא" x-morph="He,C:Vqq2ms" x-occurrence="1" x-occurrences="1" x-content="וְ⁠קָרָ֣אתָ"\*\w and|x-occurrence="1" x-occurrences="1"\w*
+\zaln-s |x-strong="c:H7121" x-lemma="קָרָא" x-morph="He,C:Vqq2ms" x-occurrence="1" x-occurrences="1" x-content="וְ⁠קָרָ֣אתָ"\*\w and|x-occurrence="2" x-occurrences="2"\w*
 \w proclaim|x-occurrence="1" x-occurrences="1"\w*\zaln-e\*
 \zaln-s |x-strong="H8033" x-lemma="שָׁם" x-morph="He,D" x-occurrence="1" x-occurrences="1" x-content="שָּׁ֔ם"\*\w there|x-occurrence="1" x-occurrences="1"\w*\zaln-e\*
 \zaln-s |x-strong="H0853" x-lemma="אֵת" x-morph="He,To" x-occurrence="1" x-occurrences="1" x-content="אֶת"\*\zaln-s |x-strong="d:H1697" x-lemma="דָּבָר" x-morph="He,Td:Ncmpa" x-occurrence="1" x-occurrences="1" x-content="הַ⁠דְּבָרִ֖ים"\*\w the|x-occurrence="5" x-occurrences="5"\w*
@@ -14109,8 +14112,8 @@
 \w Son|x-occurrence="1" x-occurrences="1"\w*
 \w of|x-occurrence="3" x-occurrences="4"\w*\zaln-e\*
 \zaln-s |x-strong="H2011" x-lemma="הִנֹּם" x-morph="He,Np" x-occurrence="1" x-occurrences="1" x-content="הִנֹּ֑ם"\*\w Hinnom|x-occurrence="1" x-occurrences="1"\w*\zaln-e\*,
-\zaln-s |x-strong="H3588b" x-lemma="כִּי" x-morph="He,C" x-occurrence="1" x-occurrences="1" x-content="כִּ֖י"\*\zaln-s |x-strong="H0518b" x-lemma="אִם" x-morph="He,C" x-occurrence="1" x-occurrences="1" x-content="אִם"\*\w but|x-occurrence="1" x-occurrences="1"\w*
-\w rather|x-occurrence="1" x-occurrences="1"\w*\zaln-e\*\zaln-e\*,
+\zaln-s |x-strong="H3588b" x-lemma="כִּי" x-morph="He,C" x-occurrence="1" x-occurrences="1" x-content="כִּ֖י"\*\w but|x-occurrence="1" x-occurrences="1"\w*\zaln-e\*
+\zaln-s |x-strong="H0518b" x-lemma="אִם" x-morph="He,C" x-occurrence="1" x-occurrences="1" x-content="אִם"\*\w rather|x-occurrence="1" x-occurrences="1"\w*\zaln-e\*,
 \zaln-s |x-strong="H1516" x-lemma="גַּיְא" x-morph="He,Ncbsc" x-occurrence="1" x-occurrences="1" x-content="גֵּ֥יא"\*\w the|x-occurrence="4" x-occurrences="4"\w*
 \w Valley|x-occurrence="2" x-occurrences="2"\w*\zaln-e\*
 \zaln-s |x-strong="d:H2028" x-lemma="הֲרֵגָה" x-morph="He,Td:Ncfsa" x-occurrence="1" x-occurrences="1" x-content="הַ⁠הֲרֵגָֽה"\*\w of|x-occurrence="4" x-occurrences="4"\w*
@@ -14160,11 +14163,11 @@
 \w give|x-occurrence="1" x-occurrences="1"\w*\zaln-e\*
 \zaln-s |x-strong="H0853" x-lemma="אֵת" x-morph="He,To" x-occurrence="2" x-occurrences="2" x-content="אֶת"\*\zaln-s |x-strong="H5038" x-lemma="נְבֵלָה" x-morph="He,Ncfsc:Sp3mp" x-occurrence="1" x-occurrences="1" x-content="נִבְלָתָ⁠ם֙"\*\w their|x-occurrence="3" x-occurrences="3"\w*
 \w corpses|x-occurrence="1" x-occurrences="1"\w*\zaln-e\*\zaln-e\*
-\zaln-s |x-strong="l:H3978" x-lemma="מַאֲכָל" x-morph="He,R:Ncmsa" x-occurrence="1" x-occurrences="1" x-content="לְ⁠מַֽאֲכָ֔ל"\*\w as|x-occurrence="1" x-occurrences="1"\w*
+\zaln-s |x-strong="l:H3978" x-lemma="מַאֲכָל" x-morph="He,R:Ncmsa" x-occurrence="1" x-occurrences="1" x-content="לְ⁠מַֽאֲכָ֔ל"\*\w for|x-occurrence="1" x-occurrences="1"\w*
 \w food|x-occurrence="1" x-occurrences="1"\w*\zaln-e\*
 \zaln-s |x-strong="l:H5775" x-lemma="עוֹף" x-morph="He,R:Ncmsc" x-occurrence="1" x-occurrences="1" x-content="לְ⁠ע֥וֹף"\*\w to|x-occurrence="3" x-occurrences="4"\w*
 \w the|x-occurrence="6" x-occurrences="9"\w*
-\w birds|x-occurrence="1" x-occurrences="1"\w*
+\w bird|x-occurrence="1" x-occurrences="1"\w*
 \w of|x-occurrence="4" x-occurrences="5"\w*\zaln-e\*
 \zaln-s |x-strong="d:H8064" x-lemma="שָׁמַיִם" x-morph="He,Td:Ncmpa" x-occurrence="1" x-occurrences="1" x-content="הַ⁠שָּׁמַ֖יִם"\*\w the|x-occurrence="7" x-occurrences="9"\w*
 \w heavens|x-occurrence="1" x-occurrences="1"\w*\zaln-e\*
@@ -14219,7 +14222,7 @@
 \zaln-s |x-strong="H1323" x-lemma="בַּת" x-morph="He,Ncfpc:Sp3mp" x-occurrence="1" x-occurrences="1" x-content="בְּנֹתֵי⁠הֶ֔ם"\*\w their|x-occurrence="2" x-occurrences="4"\w*
 \w daughters|x-occurrence="1" x-occurrences="1"\w*\zaln-e\*,
 \zaln-s |x-strong="c:H0376" x-lemma="אִישׁ" x-morph="He,C:Ncmsa" x-occurrence="1" x-occurrences="1" x-content="וְ⁠אִ֥ישׁ"\*\w and|x-occurrence="2" x-occurrences="4"\w*
-\w each|x-occurrence="1" x-occurrences="1"\w*
+\w a|x-occurrence="1" x-occurrences="1"\w*
 \w man|x-occurrence="1" x-occurrences="1"\w*\zaln-e\*
 \zaln-s |x-strong="H0398" x-lemma="אָכַל" x-morph="He,Vqi3mp" x-occurrence="1" x-occurrences="1" x-content="יֹאכֵ֑לוּ"\*\w will|x-occurrence="2" x-occurrences="3"\w*
 \w eat|x-occurrence="2" x-occurrences="2"\w*\zaln-e\*
@@ -14343,28 +14346,27 @@
 \v 13 \zaln-s |x-strong="c:H1961" x-lemma="הָיָה" x-morph="He,C:Vqq3cp" x-occurrence="1" x-occurrences="1" x-content="וְ⁠הָי֞וּ"\*\w And|x-occurrence="1" x-occurrences="1"\w*\zaln-e\*
 \zaln-s |x-strong="H1004b" x-lemma="בַּיִת" x-morph="He,Ncmpc" x-occurrence="1" x-occurrences="1" x-content="בָּתֵּ֣י"\*\w the|x-occurrence="1" x-occurrences="7"\w*
 \w houses|x-occurrence="1" x-occurrences="3"\w*
-\w of|x-occurrence="1" x-occurrences="8"\w*\zaln-e\*
+\w of|x-occurrence="1" x-occurrences="7"\w*\zaln-e\*
 \zaln-s |x-strong="H3389" x-lemma="יְרוּשָׁלִַ͏ם" x-morph="He,Np" x-occurrence="1" x-occurrences="1" x-content="יְרוּשָׁלִַ֗ם"\*\w Jerusalem|x-occurrence="1" x-occurrences="1"\w*\zaln-e\*
 \zaln-s |x-strong="c:H1004b" x-lemma="בַּיִת" x-morph="He,C:Ncmpc" x-occurrence="1" x-occurrences="1" x-content="וּ⁠בָתֵּי֙"\*\w and|x-occurrence="1" x-occurrences="2"\w*
 \w the|x-occurrence="2" x-occurrences="7"\w*
 \w houses|x-occurrence="2" x-occurrences="3"\w*
-\w of|x-occurrence="2" x-occurrences="8"\w*\zaln-e\*
+\w of|x-occurrence="2" x-occurrences="7"\w*\zaln-e\*
 \zaln-s |x-strong="H4428" x-lemma="מֶלֶךְ" x-morph="He,Ncmpc" x-occurrence="1" x-occurrences="1" x-content="מַלְכֵ֣י"\*\w the|x-occurrence="3" x-occurrences="7"\w*
 \w kings|x-occurrence="1" x-occurrences="1"\w*
-\w of|x-occurrence="3" x-occurrences="8"\w*\zaln-e\*
+\w of|x-occurrence="3" x-occurrences="7"\w*\zaln-e\*
 \zaln-s |x-strong="H3063" x-lemma="יְהוּדָה" x-morph="He,Np" x-occurrence="1" x-occurrences="1" x-content="יְהוּדָ֔ה"\*\w Judah|x-occurrence="1" x-occurrences="1"\w*\zaln-e\*
-\zaln-s |x-strong="c:H1961" x-lemma="הָיָה" x-morph="He,C:Vqq3cp" x-occurrence="1" x-occurrences="1" x-content="וְ⁠הָי֞וּ"\*\w shall|x-occurrence="1" x-occurrences="1"\w*
+\zaln-s |x-strong="c:H1961" x-lemma="הָיָה" x-morph="He,C:Vqq3cp" x-occurrence="1" x-occurrences="1" x-content="וְ⁠הָי֞וּ"\*\w will|x-occurrence="1" x-occurrences="1"\w*
 \w be|x-occurrence="1" x-occurrences="1"\w*\zaln-e\*
 \zaln-s |x-strong="k:H4725" x-lemma="מָקוֹם" x-morph="He,R:Ncmsc" x-occurrence="1" x-occurrences="1" x-content="כִּ⁠מְק֥וֹם"\*\w like|x-occurrence="1" x-occurrences="1"\w*
 \w the|x-occurrence="4" x-occurrences="7"\w*\zaln-e\*
 \zaln-s |x-strong="d:H2931" x-lemma="טָמֵא" x-morph="He,Td:Aampa" x-occurrence="1" x-occurrences="1" x-content="הַ⁠טְּמֵאִ֑ים"\*\w defiled|x-occurrence="1" x-occurrences="1"\w*\zaln-e\*
 \zaln-s |x-strong="k:H4725" x-lemma="מָקוֹם" x-morph="He,R:Ncmsc" x-occurrence="1" x-occurrences="1" x-content="כִּ⁠מְק֥וֹם"\*\w place|x-occurrence="1" x-occurrences="1"\w*
-\w of|x-occurrence="4" x-occurrences="8"\w*\zaln-e\*
+\w of|x-occurrence="4" x-occurrences="7"\w*\zaln-e\*
 \zaln-s |x-strong="d:H8612" x-lemma="תֹּפֶת" x-morph="He,Td:Np" x-occurrence="1" x-occurrences="1" x-content="הַ⁠תֹּ֖פֶת"\*\w Topheth|x-occurrence="1" x-occurrences="1"\w*\zaln-e\*,
-\zaln-s |x-strong="l:H3605" x-lemma="כֹּל" x-morph="He,R:Ncmsc" x-occurrence="1" x-occurrences="1" x-content="לְ⁠כֹ֣ל"\*\w because|x-occurrence="1" x-occurrences="1"\w*
-\w of|x-occurrence="5" x-occurrences="8"\w*
+\zaln-s |x-strong="l:H3605" x-lemma="כֹּל" x-morph="He,R:Ncmsc" x-occurrence="1" x-occurrences="1" x-content="לְ⁠כֹ֣ל"\*\w namely|x-occurrence="1" x-occurrences="1"\w*
 \w all|x-occurrence="1" x-occurrences="2"\w*
-\w of|x-occurrence="6" x-occurrences="8"\w*\zaln-e\*
+\w of|x-occurrence="5" x-occurrences="7"\w*\zaln-e\*
 \zaln-s |x-strong="d:H1004b" x-lemma="בַּיִת" x-morph="He,Td:Ncmpa" x-occurrence="1" x-occurrences="1" x-content="הַ⁠בָּתִּ֗ים"\*\w the|x-occurrence="5" x-occurrences="7"\w*
 \w houses|x-occurrence="3" x-occurrences="3"\w*\zaln-e\*
 \zaln-s |x-strong="H0834a" x-lemma="אֲשֶׁר" x-morph="He,Tr" x-occurrence="1" x-occurrences="1" x-content="אֲשֶׁ֨ר"\*\w where|x-occurrence="1" x-occurrences="1"\w*\zaln-e\*
@@ -14377,10 +14379,10 @@
 \w roofs|x-occurrence="1" x-occurrences="1"\w*\zaln-e\*
 \zaln-s |x-strong="l:H3605" x-lemma="כֹּל" x-morph="He,R:Ncmsc" x-occurrence="1" x-occurrences="1" x-content="לְ⁠כֹל֙"\*\w to|x-occurrence="1" x-occurrences="2"\w*
 \w all|x-occurrence="2" x-occurrences="2"\w*
-\w of|x-occurrence="7" x-occurrences="8"\w*\zaln-e\*
+\w of|x-occurrence="6" x-occurrences="7"\w*\zaln-e\*
 \zaln-s |x-strong="H6635a" x-lemma="צָבָא" x-morph="He,Ncbsc" x-occurrence="1" x-occurrences="1" x-content="צְבָ֣א"\*\w the|x-occurrence="6" x-occurrences="7"\w*
 \w host|x-occurrence="1" x-occurrences="1"\w*
-\w of|x-occurrence="8" x-occurrences="8"\w*\zaln-e\*
+\w of|x-occurrence="7" x-occurrences="7"\w*\zaln-e\*
 \zaln-s |x-strong="d:H8064" x-lemma="שָׁמַיִם" x-morph="He,Td:Ncmpa" x-occurrence="1" x-occurrences="1" x-content="הַ⁠שָּׁמַ֔יִם"\*\w the|x-occurrence="7" x-occurrences="7"\w*
 \w heavens|x-occurrence="1" x-occurrences="1"\w*\zaln-e\*
 \zaln-s |x-strong="c:H5258a" x-lemma="נָסַךְ" x-morph="He,C:Vha" x-occurrence="1" x-occurrences="1" x-content="וְ⁠הַסֵּ֥ךְ"\*\w and|x-occurrence="2" x-occurrences="2"\w*
